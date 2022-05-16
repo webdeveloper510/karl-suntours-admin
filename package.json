@@ -3,24 +3,24 @@
   "version": "2.13.0",
   "description": "CoreUI Free Angular 13 Admin Template",
   "author": {
-    "name": "Łukasz Holeczek",
+    "name": "\u0141ukasz Holeczek",
     "url": "http://holeczek.pl",
     "github": "https://github.com/mrholek",
     "twitter": "https://twitter.com/lukaszholeczek"
   },
   "contributors": [
     {
-      "name": "Andrzej Kopański",
+      "name": "Andrzej Kopa\u0144ski",
       "url": "https://github.com/xidedix"
     }
   ],
   "homepage": "https://coreui.io/angular",
-  "copyright": "Copyright 2017-2022 creativeLabs Łukasz Holeczek",
+  "copyright": "Copyright 2017-2022 creativeLabs \u0141ukasz Holeczek",
   "license": "MIT",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "e2e": "ng e2e"
